@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f9"
+textColor = "#191919"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Muat ulang kode begitu file disimpan, supaya tidak muncul ImportError setelah kode diubah.
+runOnSave = true
